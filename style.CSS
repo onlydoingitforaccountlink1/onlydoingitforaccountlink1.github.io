@@ -1,18 +1,56 @@
+
 body {
-    background-color:blue;
+    background-color: aqua;
     font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Menu */
+
+.top-level-menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.top-level-menu > li {
+    position: relative;
+    float: left;
+    height: 30px;
+    width: 150px;
+    background: #999999;
+}
+
+.top-level-menu > li:hover {
+    background: #CCCCCC;
+}
+
+.top-level-menu a {
+    font: bold 14px Arial, Helvetica, sans-serif;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding-left: 10px;
+    display: block;
+    line-height: 30px;
+}
+
+.top-level-menu a:hover {
+    color: #000000;
+}
+
+/* Tekstvakken */
+
 .tekstvak {
     width: 300px;
     height: 150px;
-    background-color:white;
-    border: 8px solid;color: black;
+    background-color: antiquewhite;
+    border: 2px solid navy;
     padding: 15px;
     margin: 20px;
 }
 
-.container {display: flex;
+.container {
+    display: flex;
     justify-content: center;
     align-items: flex-start;
-gap: 20px;
+    gap: 20px;
 }
