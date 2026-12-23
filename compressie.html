@@ -1,15 +1,38 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="nl">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compressie</title>
     <link rel="stylesheet" href="style2.CSS">
-    <title>dit is de titel van de pagina</title>
-    <meta charset="utf-8">
+
+    <style>
+        .container {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 20px;
+        }
+
+        .tekstvak {
+            height: auto;
+            width: min(700px, calc(100vw - 72px));
+            box-sizing: border-box;
+        }
+
+        .afbeelding {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 15px auto;
+        }
+    </style>
 </head>
 
 <body>
-    <img src="RGB.png" alt="red green blue" style="position: relative;left: 30px;top: 80px;">
 
+<!-- Navigatiemenu -->
 <ul class="top-level-menu">
     <li><a href="index.html">Home</a></li>
     <li><a href="binairstelsel.html">Binairstelsel</a></li>
@@ -18,13 +41,152 @@
     <li><a href="compressie.html">Compressie</a></li>
 </ul>
 
-<h1>mijn eerste webpagina</h1>
-
 <div class="container">
 
     <div class="tekstvak">
-      dit is compressie, cool toch?
+        <h1>Wat is compressie?</h1>
+
+        <p>
+            Compressie is het kleiner maken van bestanden.
+            Dit gebeurt door de hoeveelheid gegevens die nodig is
+            om een bestand op te slaan te verminderen.
+        </p>
+
+        <p>
+            Hierdoor nemen bestanden minder opslagruimte in beslag
+            en kunnen ze sneller via het internet worden verstuurd.
+        </p>
+
+        <p>
+            Denk bijvoorbeeld aan foto's, video's, muziek en documenten.
+            Deze bestanden kunnen soms behoorlijk groot zijn.
+            Door compressie worden ze kleiner gemaakt.
+        </p>
     </div>
+
+    <div class="tekstvak">
+        <h2>Hoe werkt compressie?</h2>
+
+        <p>
+            Een computer zoekt naar manieren om gegevens efficiënter
+            op te slaan. Bijvoorbeeld door herhalingen in gegevens
+            slimmer op te slaan.
+        </p>
+
+        <p>
+            Stel dat een tekst honderd keer achter elkaar dezelfde
+            letter bevat. In plaats van iedere letter apart op te slaan,
+            kan een computer opslaan welke letter het is en hoe vaak
+            deze voorkomt.
+        </p>
+
+        <p>
+            Er zijn twee belangrijke soorten compressie:
+            lossless en lossy compressie.
+        </p>
+    </div>
+
+    <div class="tekstvak">
+        <h2>Lossless compressie</h2>
+
+        <p>
+            Lossless betekent dat er geen gegevens verloren gaan.
+            Het bestand wordt kleiner gemaakt, maar kan later
+            precies worden teruggezet naar het originele bestand.
+        </p>
+
+        <p>
+            Dit is handig bij documenten en bestanden waarbij
+            geen informatie verloren mag gaan.
+        </p>
+
+        <h3>Voorbeelden:</h3>
+
+        <ul>
+            <li>ZIP-bestanden.</li>
+            <li>PNG-afbeeldingen.</li>
+            <li>FLAC-muziekbestanden.</li>
+        </ul>
+
+        <img class="afbeelding"
+        src="https://image.samsungsds.com/in/insights/__icsFiles/afieldfile/2019/10/07/imageView2.jpg?queryString=20240716015851"
+        alt="Schema van lossless en lossy compressie">
+
+        <p>
+            Bovenaan de afbeelding zie je lossless compressie.
+            Het bestand wordt kleiner gemaakt en kan daarna
+            volledig worden hersteld.
+        </p>
+    </div>
+
+    <div class="tekstvak">
+        <h2>Lossy compressie</h2>
+
+        <p>
+            Lossy betekent dat er tijdens het kleiner maken van
+            een bestand gegevens verloren gaan. Het bestand wordt
+            hierdoor vaak veel kleiner, maar kan niet meer precies
+            hetzelfde worden als het origineel.
+        </p>
+
+        <p>
+            Bij foto's kan bijvoorbeeld een klein beetje beeldinformatie
+            verdwijnen. Vaak merk je dit niet meteen, maar bij sterke
+            compressie kan de kwaliteit duidelijk minder worden.
+        </p>
+
+        <h3>Voorbeelden:</h3>
+
+        <ul>
+            <li>JPEG-afbeeldingen.</li>
+            <li>MP3-muziekbestanden.</li>
+            <li>Veel videobestanden.</li>
+        </ul>
+
+        <p>
+            Onderaan de afbeelding zie je lossy compressie.
+            Hierbij verdwijnt een deel van de oorspronkelijke informatie.
+        </p>
+    </div>
+
+    <div class="tekstvak">
+        <h2>Waarom gebruiken we compressie?</h2>
+
+        <ul>
+            <li>Bestanden nemen minder opslagruimte in.</li>
+            <li>Bestanden kunnen sneller worden verstuurd.</li>
+            <li>Websites kunnen sneller laden.</li>
+            <li>Er is minder opslagruimte nodig op computers en telefoons.</li>
+        </ul>
+
+        <p>
+            Zonder compressie zouden veel bestanden veel meer ruimte
+            innemen. Vooral bij video's en foto's zou dat behoorlijk
+            onhandig zijn.
+        </p>
+    </div>
+
+    <div class="tekstvak">
+        <h2>Conclusie</h2>
+
+        <p>
+            Compressie is een belangrijke techniek om bestanden
+            kleiner te maken. Lossless compressie zorgt ervoor dat
+            alle oorspronkelijke informatie behouden blijft.
+            Bij lossy compressie wordt een deel van de informatie
+            verwijderd om het bestand nog kleiner te maken.
+        </p>
+
+        <h3>Bronnen</h3>
+
+        <ul>
+            <li><a href="https://www.ibm.com/think/topics/data-reduction">IBM - Data Compression</a></li>
+            <li><a href="https://www.london.ac.uk/sites/default/files/study-guides/data-compression.pdf">University of London - Data Compression</a></li>
+            <li><a href="https://www.samsungsds.com/in/insights/there-would-be-no-youtube-or-the-internet-without-compression.html">Samsung SDS - Afbeelding compressie</a></li>
+        </ul>
+    </div>
+
 </div>
+
 </body>
 </html>
