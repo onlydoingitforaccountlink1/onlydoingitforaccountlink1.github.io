@@ -57,3 +57,11 @@ body {
     align-items: flex-start;
     gap: 20px;
 }
+
+
+.rgb-afbeelding {
+    width: 350px;
+    height: auto;
+    margin: 20px;
+}
+
