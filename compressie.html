@@ -27,6 +27,13 @@
             display: block;
             margin: 15px auto;
         }
+
+        .video {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            border: none;
+            margin-top: 10px;
+        }
     </style>
 </head>
 
@@ -53,6 +60,24 @@
     </div>
 
     <div class="tekstvak">
+        <h2>Video over compressie</h2>
+
+        <p>In deze video wordt uitgelegd hoe compressie werkt en wat het verschil is tussen lossless en lossy compressie.</p>
+
+        <iframe class="video"
+        src="https://www.youtube-nocookie.com/embed/rSY-3lT70SM"
+        title="Understanding Data Compression"
+        allowfullscreen>
+        </iframe>
+
+        <h3>Samenvatting van de video</h3>
+
+        <p>In de video wordt uitgelegd dat bestanden kleiner gemaakt kunnen worden door gegevens slimmer op te slaan of informatie te verwijderen. Bij lossless compressie blijft alle informatie behouden. Bij lossy compressie verdwijnt een deel van de informatie, waardoor het bestand kleiner wordt.</p>
+
+        <p>De video laat voorbeelden zien van afbeeldingen en muziekbestanden. Het verschil is ook belangrijk bij video's: door informatie te verwijderen kunnen videobestanden kleiner worden, maar kan de beeldkwaliteit achteruitgaan.</p>
+    </div>
+
+    <div class="tekstvak">
         <h2>Lossless compressie</h2>
         <p>Bij lossless compressie gaat er geen informatie verloren. Het bestand kan volledig worden hersteld naar het origineel.</p>
 
@@ -70,13 +95,13 @@
 
     <div class="tekstvak">
         <h2>Lossy compressie</h2>
-        <p>Bij lossy compressie verdwijnen er gegevens om het bestand kleiner te maken. Het originele bestand kan daardoor niet volledig worden hersteld.</p>
+        <p>Bij lossy compressie verdwijnen gegevens om het bestand kleiner te maken. Het originele bestand kan daardoor niet volledig worden hersteld.</p>
 
         <h3>Voorbeelden</h3>
         <ul>
             <li>JPEG-afbeeldingen.</li>
             <li>MP3-muziekbestanden.</li>
-            <li>Videobestanden.</li>
+            <li>Veel videobestanden.</li>
         </ul>
     </div>
 
@@ -99,6 +124,7 @@
             <li><a href="https://www.ibm.com/think/topics/data-reduction">IBM - Data Compression</a></li>
             <li><a href="https://www.london.ac.uk/sites/default/files/study-guides/data-compression.pdf">University of London</a></li>
             <li><a href="https://www.samsungsds.com/in/insights/there-would-be-no-youtube-or-the-internet-without-compression.html">Samsung SDS</a></li>
+            <li><a href="https://www.youtube.com/watch?v=rSY-3lT70SM">YouTube - Understanding Data Compression</a></li>
         </ul>
     </div>
 
